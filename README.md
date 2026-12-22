@@ -10,6 +10,22 @@ Try it in 30 seconds: <https://shenoudaemad.github.io/ac-feedback/?lang=en>
 
 ---
 
+## الصور · Screenshots
+
+صور من تشغيل الصفحة نفسها، والرسم البياني محسوب بـ`solve()` من أرقام المشروع.
+
+**١. الصفحة (عربي)، شارع ساكن: الشارع أسخن من الهوا بـ٤٫١°، والمكيفات بتدفع ٢٩٪ زيادة من فاتورة الشارع.**
+
+![ac-feedback running, calm street, Arabic UI](assets/ac-feedback-live-ar.png)
+
+**٢. نفس الصفحة لتحت: جدول الأرقام (حرارة الشارع، الزيادة، الكهرباء لكل متر) وأزرار حالات الشارع.**
+
+![ac-feedback numbers table and street presets, Arabic UI](assets/ac-feedback-results-ar.png)
+
+**٣. الرسم البياني: الزيادة في حرارة الشارع ونسبة الزيادة في الكهرباء مقابل سرعة الهوا.**
+
+![ac-feedback chart: street temperature rise and extra cooling power against wind speed](assets/ac-feedback-chart.png)
+
 ## المشكلة · The problem
 
 المكيف مش بيبخّر الحرارة، هو بينقلها: بيسحبها من الشقة ويرميها في الهوا اللي قصاد الشباك. في شارع ضيق بهوا ساكن، الحرارة دي بتتكدّس في الشارع، والشارع الأسخن بيرفع الحمل على كل مكيف فيه، فكل مكيف بيرمي حرارة أكتر. ده مش تفسير نظري: في يوم ٣٨ درجة ورياح ٠٫٥ م/ث، الحلقة دي لوحدها بترفع حرارة الشارع ٤ درجات، وتخلّي ٢٩٪ من كهرباء المكيفات في الشارع ده مخصصة لمقاومة الحلقة نفسها.
